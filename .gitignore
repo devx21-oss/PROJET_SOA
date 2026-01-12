@@ -1,0 +1,15 @@
+# Frontend
+node_modules/
+
+# Backend (Java / Spring)
+target/
+*.class
+*.jar
+*.war
+
+# Env
+.env
+
+# IDE
+.vscode/
+.idea/
